@@ -1,1 +1,1 @@
-(Home)[https://github.com/fxi/accessModShiny/wiki]
+[home](https://github.com/fxi/accessModShiny/wiki)
