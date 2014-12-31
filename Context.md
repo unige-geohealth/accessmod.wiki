@@ -1,4 +1,4 @@
-# Background
+# Background context
 HGF/CEP has been working together with a team of experts in geographic mapping to conduct analysis on geographic access to health services. The results are used to inform policy discussions in low-and middle-income countries regarding inequities across regions and barriers that may hinder the population accessing quality health care. Recent work by HGF assessed the geographic access and coverage of emergency obstetric care (EmOC) services in four countries. 
 
 The analysis makes use of Accessmod, which is WHO Geographic Information System (GIS) software that works of the standard GIS ESRI ArcGIS platform but performs additional analytical functions, such as examining the capacity of each facility to deliver services, and to run scale up scenarios. These are important functions related to strategic planning and forecasting population health needs. 
