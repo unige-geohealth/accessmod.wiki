@@ -59,6 +59,7 @@ bottom layer
 8 7 6 5   
 
 Result merged
+
 1 1 1 1   
 1 0 9 1   
 1 0 3 1   
@@ -67,9 +68,9 @@ Result merged
 * Illustration of different stack order selection
 We want to merge three maps : Lake, Highways and Track. The selected stack order will define the final merged map. In the figure below, we can observe that 4 different stack order will create 4 distinct scenarios:
 
-    1. Track > Highway > Lake : priority given on travel on track.
-    2. Highway > Track > Lake : priority given on travel on highways.
-    3. Track > Lake > Highway : Flood event. 
-    4. Lake > Highways > Track : Flood event, with priority given on highways.
+    * 1 Track > Highway > Lake : priority given on travel on track.
+    * 2 Highway > Track > Lake : priority given on travel on highways.
+    * 3 Track > Lake > Highway : Flood event. 
+    * 4 Lake > Highways > Track : Flood event, with priority given on highways.
  
-![](https://raw.githubusercontent.com/wiki/fxi/accessModShiny/img/mod1_stack_order.png)
+![mod_stac_order](https://raw.githubusercontent.com/wiki/fxi/accessModShiny/img/mod1_stack_order.png)
