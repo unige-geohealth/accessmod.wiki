@@ -35,7 +35,7 @@ Once selected maps are added to the stack, the layer ordering can be done. Durin
 
 ## Exemple
 
-1. Illustration of merging logic
+* Illustration of merging logic
 
 top layer
 1 1 1 1   
@@ -61,7 +61,7 @@ Result merged
 1 0 3 1
 8 7 0 5
 
-2. Illustration of different stack order selection
+* Illustration of different stack order selection
 We want to merge three maps : Lake, Highways and Track. The selected stack order will define the final merged map. In the figure below, we can observe that 4 different stack order will create 4 distinct scenarios:
 
     1. Track > Highway > Lake : priority given on travel on track.
