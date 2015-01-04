@@ -44,10 +44,10 @@ top layer
 0 0 0 0   
 
 barrier layer
-1 0 0 0
-0 1 0 0 
-0 0 1 0
-0 0 1 0
+1 0 0 0 \n
+0 1 0 0 \n
+0 0 1 0 \n
+0 0 1 0 \n
 
 bottom layer
 3 4 5 7
