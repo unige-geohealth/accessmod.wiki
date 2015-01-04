@@ -26,6 +26,7 @@ This module use only raster maps with the same resolutions and coordinate refere
 
 ### Example
 We want to merge three maps : Lake, Highways and Track. The selected stack order will define the final merged map. In the figure below, we can observe that 4 different stack order will create 4 distinct scenarios:
+
 1. Track > Highway > Lake : priority given on travel on track.
 2. Highway > Track > Lake : priority given on travel on highways.
 3. Track > Lake > Highway : Flood event. 
