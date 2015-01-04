@@ -13,10 +13,18 @@ This module allow user to create a raster map that contains categories of land c
 1. In map manager, add maps: _land cover_ (raster), _road_ (vector), _barrier_ (vector) 
 2. In module 1, for each maps, define the table of categories and add maps to _stack_
 3. In _stack_ move maps in selected order (see [detail](#detail))
-4. Add at least one tag and proceed to merge maps.
+4. Add at least one tag and proceed to merging maps process.
 
 
 ## Parameters
+1. Landcover: a table of categories and corresponding labels. Edition can be done from the UI
+[[img/mod1_lcv.png]]
+2. Road : a table of distinct combinaison from a category column and a label column. Selection is done with a drop down menu.
+[[img/mod1_stack.png]]
+3. Barrier : selection on the type of geometry to import as a barrier: point; line; area. 
+[[img/mod1_barrier.png]]
+4. Merge
+[[img/mod1_stack_merge.png]]
 
 
 ## Return
@@ -73,4 +81,4 @@ We want to merge three maps : Lake, Highways and Track. The selected stack order
     * 3 Track > Lake > Highway : Flood event. 
     * 4 Lake > Highways > Track : Flood event, with priority given on highways.
  
-![mod_stac_order](https://raw.githubusercontent.com/wiki/fxi/accessModShiny/img/mod1_stack_order.png)
+[[img/mod1_stack_order.png]]
