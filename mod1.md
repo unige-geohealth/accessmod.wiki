@@ -81,4 +81,4 @@ We want to merge three maps : Lake, Highways and Track. The selected stack order
     * 3 Track > Lake > Highway : Flood event. 
     * 4 Lake > Highways > Track : Flood event, with priority given on highways.
  
-[[img/mod1_stack_order.png]]
+[[img/mod1_stack_order.png|align=center]]
