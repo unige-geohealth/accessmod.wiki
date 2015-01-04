@@ -2,9 +2,9 @@
 
 This is the main page of this wiki
 
-* Description and history of the project [[Description]]
-* installation [[installation]]
-* general usage and glossary [[usage]]
+* [[Description]] and history of the project. 
+* [[Installation]] and configuring.
+* [[General usage]] and glossary.
 
 * module 1 [[mod1]]
 * module 2 [[mod2]]
