@@ -1,9 +1,9 @@
 # Module 1 : merge maps
 
-- [Description](#Description)
-- [Parameters](#Parameters)
-- [Return](#Return)
-- [Detail](#Detail)
+- [Description](#description)
+- [Parameters](#parameters)
+- [Return](#return)
+- [Detail](#detail)
 
 ## Description
 This module allow user to create a raster map that contains categories of land cover, categories of road and barriers. The module will merge the maps provided in selected order.
