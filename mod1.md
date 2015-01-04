@@ -44,10 +44,10 @@ top layer
 0 0 0 0   
 
 barrier layer
-1 0 0 0 \n
-0 1 0 0 \n
-0 0 1 0 \n
-0 0 1 0 \n
+1 0 0 0
+0 1 0 0 
+0 0 1 0 
+0 0 1 0 
 
 bottom layer
 3 4 5 7
@@ -70,5 +70,3 @@ We want to merge three maps : Lake, Highways and Track. The selected stack order
     4. Lake > Highways > Track : Flood event, with priority given on highways.
  
 ![](https://raw.githubusercontent.com/wiki/fxi/accessModShiny/img/mod1_stack_order.png)
-
-
