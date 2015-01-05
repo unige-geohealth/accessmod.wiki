@@ -1,6 +1,5 @@
 
 * [[Description and history of the project|description]] 
-* [[Installation and configure|installation]]
 * [[Quick start|quickstart]] 
 
 * [[Module 1: merging landcover map|mod1]]
