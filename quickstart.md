@@ -57,22 +57,26 @@ Format supported (for now):
 Launch a browser (Firefox, opera, safari, chrome or internet explorer 10+) and go to `http://localhost:8080`
 [[img/project_001.png]]
 
-1. click on "New location"
-2. type a location name: e.g. "testLocation90m"
+* 1. click on "New location"
+* 2. type a location name: e.g. "test_90_m"
+
 [[img/project_002.png]]
-3. choose a DEM dataset: here, a set of Arc Grid files (.adf) 
+
+* 3. choose a DEM dataset: here, a set of [ESRI Grid](http://en.wikipedia.org/wiki/Esri_grid) files (.adf)
+
 [[img/project_003.png]]
-4. After uploading process, you can see some information about the projection used and visualise the dataset extent on the right panel:
+
+* 4. After uploading process, you can see some information about the projection used and visualise the dataset extent on the right panel:
+
 [[img/project_005.png]]
 
 Done ! Your location is set and you can manage your maps!
 
 
+## Manage maps
 
 
 
-
-## How to Manage maps ?
 
 # Uninstall
 
@@ -80,4 +84,3 @@ To remove accessmod 5:
 1. Delete the folder you've created in installation step
 2. [Remove Vagrant](https://docs.vagrantup.com/v2/installation/uninstallation.html)
 3. [Remove Virtual box](https://www.virtualbox.org/manual/ch02.html)
-
