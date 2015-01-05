@@ -2,11 +2,11 @@
 
 This is the main page of this wiki
 
-* [[Description]] and history of the project. 
-* [[Installation]] and configuring.
-* [[General usage]] and glossary.
+* [[Description and history of the project|description]] 
+* [[Installation and configure|installation]]
+* [[Quick start|quickstart]] 
 
-* module 1 [[mod1]]
-* module 2 [[mod2]]
-* module 3 [[mod3]]
-* module 5 [[mod4]]
+* [[Module 1: merging landcover map|mod1]]
+* [[Module 2: cumulative time cost map|mod2]]
+* [[Module 3: | mod3]]
+* [[Module 4: | mod4]]
