@@ -1,4 +1,4 @@
-Table of contents
+##Table of contents
 * [[Description and history of accessmod|description]]
 * [[Quick start|quickstart]]
 * [[Module 1: merging landcover map|mod1]]
