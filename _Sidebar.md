@@ -1,5 +1,5 @@
 ##Table of contents
-* [[Description and history of accessmod|description]]
+* [[Description and history of AccessMod|description]]
 * [[Quick start|quickstart]]
 * [[Module 1: merging landcover map|mod1]]
 * [[Module 2: cumulative time cost map|mod2]]
