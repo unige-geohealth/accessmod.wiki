@@ -59,9 +59,13 @@ Launch a browser (Firefox, opera, safari, chrome or internet explorer 10+) and g
 
 1. click on "New location"
 2. type a location name: e.g. "testLocation90m"
-[[img/project002.png]]
-3. choose a DEM dataset 
-4.  
+[[img/project_002.png]]
+3. choose a DEM dataset: here, a set of Arc Grid files (.adf) 
+   [[img/project_003.png]]
+4. After uploading process, you can see some information about the projection used and visualise the dataset extent on the right panel:
+   [[img/project_005.png]]
+
+Done ! Your location is set and you can manage your maps!
 
 
 
