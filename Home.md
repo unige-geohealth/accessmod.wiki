@@ -1,6 +1,6 @@
 # [[img/logo128x128.png|width=30px]] AccessMod 5 User manual
 
-AccessMod 5 main documentation.
+_accessmod 5_  main documentation.
 
 
 ##Table of contents
