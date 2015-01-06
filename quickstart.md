@@ -21,7 +21,7 @@ To use _accessmodServer_ on a desktop computer, we need two others open-source s
 - Windows, Linux or Mac computer; 
 - Administrator rights (depending on your os / configuration);
 - A GIS software to prepare the data (spatial reference system, extent, resolution,etc..) and analyse the results. E.g. [Qgis](http://www.qgis.org/en/site/), [Grass](http://grass.osgeo.org/grass70), [Saga](http://www.saga-gis.org/), ArcGIS, etc.. Full list : [GIS software on wikipedia.org](http://en.wikipedia.org/wiki/List_of_geographic_information_systems_software#Desktop_GIS);
-- Minimum 2GB of free RAM. Recommended: 6GB or more;
+- Minimum 2GB of free RAM. Recommended: 3GB or more;
 - Minimum 4GB of free disk space. Recommended: 20GB or more, depending on your dataset.
 
 ## First step
