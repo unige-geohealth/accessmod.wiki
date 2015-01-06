@@ -81,6 +81,7 @@ Done ! Your location is set and you can manage your maps!
 # Uninstall
 
 To remove accessmod 5:
+
 1. Delete the folder you've created in installation step
 2. [Remove Vagrant](https://docs.vagrantup.com/v2/installation/uninstallation.html)
 3. [Remove Virtual box](https://www.virtualbox.org/manual/ch02.html)
