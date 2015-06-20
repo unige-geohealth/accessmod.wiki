@@ -45,7 +45,7 @@ CANDIDATE SELECTION
 ### A. Initial candidates based on :
 
 * A1. ( Population or Population residual) || (land cover merged) 
-* A2. [checkbox] Use vector exclusion zone ? [select] (all) vector ? [radio] inside/outside ? [numeric] Buffer distance?
+* A2. [checkbox] Use vector exclusion zone ? [select] vector ? [radio] inside/outside ? [numeric] Buffer distance?
 * A3. [checkbox] Use land cover category to exclude ? [multiple select] Categories ?
 
 ### B. Rules to re-evaluate after each new located facility :
