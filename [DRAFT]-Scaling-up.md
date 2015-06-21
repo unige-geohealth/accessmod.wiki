@@ -23,7 +23,7 @@ INPUT
 
 ### BASE INPUT 
 
-* [select] Population OR Population residual.
+* [select] Population + population residual.
 * [select] Merged land cover.
 
 ### OPTIONAL
