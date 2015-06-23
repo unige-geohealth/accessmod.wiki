@@ -2,7 +2,7 @@ AccessMod 5 Scaling up
 ====================== 
 
 Multicriteria best location algorithm.
-111This draft will define the new approach for locate new facilities, with de description of user input.
+This draft will define the new approach for locate new facilities, with de description of user input.
 
 
 Definition:
