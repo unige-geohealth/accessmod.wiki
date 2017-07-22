@@ -1,6 +1,6 @@
 ### Table of contents
 * [Introduction](#introduction)
-* [Instalation](#installation)
+* [Installation](#installation)
 * [First project](#create-your-first-project)
 * [Uninstall](#uninstall)
 
