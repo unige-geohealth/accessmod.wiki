@@ -19,7 +19,7 @@ This module allow user to create a raster map that contains categories of land c
 ## Parameters
 1. Landcover: a table of categories and corresponding labels. Edition can be done from the UI
 [[img/mod1_lcv.png]]
-2. Road : a table of distinct combinaison from a category column and a label column. Selection is done with a drop down menu.
+2. Road : a table of distinct combinasion from a category column and a label column. Selection is done with a drop down menu.
 [[img/mod1_stack.png]]
 3. Barrier : selection on the type of geometry to import as a barrier: point; line; area. 
 [[img/mod1_barrier.png]]
@@ -35,13 +35,13 @@ This module use only raster maps with the same resolutions and coordinate refere
 
 ### Add to stack process
 - Land cover. After the map has been selected, the original category are extracted and displayed in a table. After editing this table, when _add to stack_ is called, the new category table is linked to the provided map and a copy is made to be displayed in stack list.
-- Road. After the map selection, a function search for an integer and a character column in the attribute table and display the results in menu. When the choice of category and value columns are set, the distinct combinaison are shown in a table. When the resulting table is correct, the _add to stack_ process will look on each category and extract a subset of geometry to be rasterized and added to the stack.
-- Barrier. After the map selection, a table will show a summary of geometry feature. The user can then select area, line or point geometry to be rasterised. After this choice, the _add to stack_ process will create, a raster layer. This stack layer will not contain any category and will be used as a inverse mask for the raster merging.
+- Road. After the map selection, a function search for an integer and a character column in the attribute table and display the results in menu. When the choice of category and value columns are set, the distinct combinasion are shown in a table. When the resulting table is correct, the _add to stack_ process will look on each category and extract a subset of geometry to be rasterized and added to the stack.
+- Barrier. After the map selection, a table will show a summary of geometry feature. The user can then select area, line or point geometry to be rasterized. After this choice, the _add to stack_ process will create, a raster layer. This stack layer will not contain any category and will be used as a inverse mask for the raster merging.
 
 ### Ordering and merging process
-Once selected maps are added to the stack, the layer ordering can be done. During the merging process, the non-null cells from first layer on top will be added to the resulting merged map. The fallowing layers will fill any NULL value given by the precedent layers. The barrier layers act as inverse masks for the next maps below them: value are then added only if they match an available cell and if they match a cell not covered by the barrier.
+Once selected maps are added to the stack, the layer ordering can be done. During the merging process, the non-null cells from first layer on top will be added to the resulting merged map. The following layers will fill any NULL value given by the precedent layers. The barrier layers act as inverse masks for the next maps below them: value are then added only if they match an available cell and if they match a cell not covered by the barrier.
 
-## Exemple
+## Example
 
 * Illustration of merging logic
 
